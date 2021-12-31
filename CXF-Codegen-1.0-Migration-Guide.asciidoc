@@ -1,0 +1,93 @@
+This document is meant to help you migrate your build to CXF Codegen 1.0 by providing concrete examples.
+
+== Migrating to new tasks API
+
+Given the following example:
+
+++++
+<details open>
+<summary>Groovy</summary>
+++++
+
+[source,groovy]
+----
+cxfCodegen {
+    wsdl2java {
+        example {
+            wsdl = file("example.wsdl")
+        }
+    }
+}
+----
+
+++++
+</details>
+++++
+
+++++
+<details>
+<summary>Kotlin</summary>
+++++
+
+[source,kotlin]
+----
+cxfCodegen {
+    wsdl2java {
+        example {
+            wsdl.set(file("example.wsdl"))
+        }
+    }
+}
+----
+
+++++
+</details>
+++++
+
+The new way using the new task type would be:
+
+++++
+<details open>
+<summary>Groovy</summary>
+++++
+
+[source,groovy]
+----
+import io.mateo.cxf.codegen.wsdl2java.Wsdl2Java
+
+// ...
+
+tasks.register("example", Wsdl2Java) {
+    toolOptions {
+        wsdl.set(file("example.wsdl"))
+    }
+}
+----
+
+++++
+</details>
+++++
+
+++++
+<details>
+<summary>Kotlin</summary>
+++++
+
+[source,kotlin]
+----
+import io.mateo.cxf.codegen.wsdl2java.Wsdl2Java
+
+// ...
+
+tasks.register("example", Wsdl2Java::class) {
+    toolOptions {
+        wsdl.set(file("example.wsdl"))
+    }
+}
+----
+
+++++
+</details>
+++++
+
+**Remember to import the custom task type or fully qualify the type.**
