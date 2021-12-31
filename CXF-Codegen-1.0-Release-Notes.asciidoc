@@ -1,0 +1,9 @@
+== Upgrading from CXF Codegen 1.0.0-rc.3
+
+== Deprecations from 1.0.0-rc.3
+
+The `cxfCodegen { }` has been deprecated in favor of direct task creation using the new `Wsdl2Java` task type. Please ensure you are creating tasks manually and utilizing the `toolOptions` of the task instead.
+
+== New and noteworthy
+
+A new API has been added to solve many of the shortcomings of the existing `cxfCodegen { }` extension API. This API is a new custom task type that has a _strong_ coupling to the `wsdl2java` tool options.
