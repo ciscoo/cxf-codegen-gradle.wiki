@@ -59,6 +59,7 @@ import io.mateo.cxf.codegen.wsdl2java.Wsdl2Java
 
 tasks.register("example", Wsdl2Java) {
     toolOptions {
+        // Must use `set()` here instead of `=` because the backing field is `final`
         wsdl.set(file("example.wsdl"))
     }
 }
