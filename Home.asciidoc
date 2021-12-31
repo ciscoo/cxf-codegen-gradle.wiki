@@ -1,0 +1,11 @@
+CXF Codegen is a Gradle plugin port of the https://cxf.apache.org/docs/maven-cxf-codegen-plugin-wsdl-to-java.html[Maven plugin]. The Gradle plugin offers an API similar to the one offered by the Maven plugin. The API is not a 1:1 port and leans heavily on Gradle idioms and conventions.
+
+== Supported Versions
+
+This project does not strictly adhere to https://semver.org/[semver] even though semantic versioning is used. See the link:Supported-Versions["Supported Versions"] page for further details.
+
+== Release Notes
+
+See the following release notes for upgrade instructions and _new and noteworthy_ features:
+
+- link:CXF-Codegen-1.0-Release-Notes[v1.0]
