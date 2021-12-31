@@ -1,0 +1,8 @@
+# Pages
+
+https://github.com/ciscoo/cxf-codegen-gradle/wiki[**Home**]
+
+link:Supported-Versions[**Supported Versions**]
+
+## Release Notes
+link:CXF-Codegen-1.0-Release-Notes[**v1.0**]
