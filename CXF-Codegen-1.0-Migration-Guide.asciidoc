@@ -91,3 +91,5 @@ tasks.register("example", Wsdl2Java::class) {
 ++++
 
 **Remember to import the custom task type or fully qualify the type.**
+
+All options available under the extension are available under the `toolOptions`. They are exactly the same, all options that were previously configured using the extension can be configured directly using the task.
