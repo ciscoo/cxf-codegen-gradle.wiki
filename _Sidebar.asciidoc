@@ -5,7 +5,10 @@ https://github.com/ciscoo/cxf-codegen-gradle/wiki[**Home**]
 link:Supported-Versions[**Supported Versions**]
 
 ## Release Notes
+
 link:CXF-Codegen-1.0-Release-Notes[**v1.0**]
+
+link:CXF-Codegen-1.1.0-Release-Notes[**v1.1.0**]
 
 ## Migration Guides
 link:CXF-Codegen-1.0-Migration-Guide[**RC -> v1.0**]
